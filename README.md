@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Data Intelligence Platform](https://databricks.com)**  
-
-  Unified cloud data and AI platform uniting Databricks Workflows orchestration, Delta Live Tables, Mosaic AI model training/serving, Unity Catalog governance, and MLflow.
-
-
-
-- **[SAP Data Intelligence Cloud (SAP Datasphere)](https://sap.com)**  
-
-  Enterprise data orchestration and machine learning suite connecting distributed enterprise data landscapes with visual pipeline modeling, Jupyter workspaces, and lifecycle MLOps.
-
-
-
-- **[Astronomer (Astro)](https://astronomer.io)**  
-
-  Enterprise managed Apache Airflow platform providing cloud-native DAG orchestration, Astro CLI preview environments, observability, and AI pipeline templates.
-
-
-
-- **[Dagster+ (Dagster Cloud)](https://dagster.io)**  
-
-  Asset-centric cloud orchestration platform offering declarative data and ML asset lineage, serverless hybrid execution, ephemeral branch deployments, and built-in observability.
-
-
-
-- **[Prefect Cloud](https://prefect.io)**  
-
-  Modern workflow orchestration control plane enabling event-driven Python data and ML pipelines, hybrid work-pool execution, real-time state monitoring, and automated retries.
-
-
-
-- **[Dataiku](https://dataiku.com)**  
-
-  Collaborative enterprise AI and data orchestration platform combining visual data preparation flows, Python/R/SQL coding notebooks, AutoML, and governed MLOps deployment.
-
-
-
-- **[Domino Data Lab](https://domino.ai)**  
-
-  Enterprise MLOps and data science orchestration platform centralizing multi-cloud GPU compute, reproducible environments, automated model monitoring, and governance.
-
-
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-
-  Multi-cloud data and AI platform featuring Snowflake Tasks/Dynamic Tables orchestration, Snowpark ML, Cortex AI pipelines, and native model registry workflows.
-
-
-
-- **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)**  
-
-  AI-powered enterprise data integration and orchestration cloud automating multi-cloud ETL/ELT pipelines, data quality, and ML-ready feature preparation.
-
-
-
-- **[Alteryx One](https://alteryx.com)**  
-
-  Automated analytics and predictive modeling platform enabling analysts and data teams to build repeatable visual data preparation and machine learning workflows.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[SAP Data Intelligence Cloud (SAP Datasphere)](https://sap.com)** | Enterprise data orchestration and machine learning suite connecting distributed enterprise data landscapes with visual pipeline modeling, Jupyter workspaces, and lifecycle MLOps. | Starts at 1,532 Capacity Units (CUs)/month minimum tenant baseline (32 GB RAM, 128 GB disk, ~200 integration hrs/month) via SAP BTP | SAP BTP Free Tier: free-forever production-like evaluation with strict capacity and feature limits | ~$210B–$227B market cap (~$43B–$45B+ annual revenue) |
+| **[Databricks Data Intelligence Platform](https://databricks.com)** | Unified cloud data and AI platform uniting Databricks Workflows orchestration, Delta Live Tables, Mosaic AI model training/serving, Unity Catalog governance, and MLflow. | Pay-as-you-go DBU pricing; add-ons like Databricks Genie start at ~$0.07/DBU (varies by cloud & tier) | Free Edition (forever): serverless-only compute, max 2X-Small SQL warehouse, max 5 concurrent jobs, daily fair-usage cap; Commercial Trial: 14–28 days with up to $400 credits | ~$190B valuation ($7B+ revenue run-rate) |
+| **[Snowflake AI Data Cloud](https://snowflake.com)** | Multi-cloud data and AI platform featuring Snowflake Tasks/Dynamic Tables orchestration, Snowpark ML, Cortex AI pipelines, and native model registry workflows. | Standard Edition starts at $2.00/credit (AWS US East); storage ~$23/TB/month | 30-day free trial with $400 in free usage credits (expires at 30 days or $400 exhaustion, whichever comes first) | ~$100B–$104B market cap (~$4.6B–$5B+ TTM revenue) |
+| **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)** | AI-powered enterprise data integration and orchestration cloud automating multi-cloud ETL/ELT pipelines, data quality, and ML-ready feature preparation. | Consumption-based IPU pools; cloud marketplace 120 IPU/month bundle starts ~$130,000+/year | Free Data Loader / Cloud Data Integration Free: free-forever tier capped at native cloud targets and lower row/volume thresholds | ~$7.5B–$7.6B valuation (~$1.64B annual revenue) |
+| **[Alteryx One](https://alteryx.com)** | Automated analytics and predictive modeling platform enabling analysts and data teams to build repeatable visual data preparation and machine learning workflows. | Starter Tier: $250/user/month billed annually ($3,000/user/year, 1–10 users) | 30-day free trial (up to 10 invited users, includes Designer, Auto Insights, and Agent Studio) | ~$4.4B acquisition valuation (~$1B ARR) |
+| **[Dataiku](https://dataiku.com)** | Collaborative enterprise AI and data orchestration platform combining visual data preparation flows, Python/R/SQL coding notebooks, AutoML, and governed MLOps deployment. | Commercial plans estimated starting ~$4,000/month (quote-based) | Free Edition (self-hosted, forever): up to 3 users, limited connectivity; Cloud Trial: 14 days, 2 seats, 4 CPUs, 32 GiB compute, 1 API service | ~$3.7B valuation ($350M+ ARR) |
+| **[Astronomer (Astro)](https://astronomer.io)** | Enterprise managed Apache Airflow platform providing cloud-native DAG orchestration, Astro CLI preview environments, observability, and AI pipeline templates. | Developer Tier: deployments start at $0.35/hr; worker compute starts at $0.13/hr | 14-day free trial (~$20 starting credits, 1 workspace, 1 deployment, smallest worker nodes) | ~$1.1B–$1.5B valuation |
+| **[Domino Data Lab](https://domino.ai)** | Enterprise MLOps and data science orchestration platform centralizing multi-cloud GPU compute, reproducible environments, automated model monitoring, and governance. | Annual enterprise contracts typically starting at $100,000+/year (platform fee + 5-seat packs) | Guided Proof of Concept (PoC) only via sales/engineering (no self-serve free trial) | ~$417M–$583M est. valuation (~$40M–$83M est. ARR) |
+| **[Dagster+ (Dagster Cloud)](https://dagster.io)** | Asset-centric cloud orchestration platform offering declarative data and ML asset lineage, serverless hybrid execution, ephemeral branch deployments, and built-in observability. | Solo Plan: $10/month base + $0.040/credit + $0.010/min serverless; Starter: $100/month | 30-day free trial on cloud tiers (plus free-forever self-hosted Dagster OSS) | ~$132M–$133M valuation (~$7M–$14M est. ARR) |
+| **[Prefect Cloud](https://prefect.io)** | Modern workflow orchestration control plane enabling event-driven Python data and ML pipelines, hybrid work-pool execution, real-time state monitoring, and automated retries. | Starter Tier: $100/month; Team Tier: $100/user/month | Hobby Tier (free forever): up to 2 users, 5 deployments, 500 serverless minutes/month, 7-day run retention, 625 API req/min | ~$128M valuation (~$13M–$14.1M est. ARR) |
 
 
 
