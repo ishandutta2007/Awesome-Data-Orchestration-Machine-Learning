@@ -55,75 +55,75 @@ The global **Data Orchestration & MLOps market** is estimated at **$4.3 billion 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub Stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
   The industry-standard open-source platform to programmatically author, schedule, and monitor complex data engineering and machine learning workflows as Python DAGs.
 
-- **[Apache Spark](https://github.com/apache/spark)** [![GitHub Stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+- **[Apache Spark](https://github.com/apache/spark)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   Unified analytics engine for large-scale distributed data processing, ETL, SQL analytics, and distributed machine learning (MLlib) across clusters.
 
-- **[Ray](https://github.com/ray-project/ray)** [![GitHub Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[Ray](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Unified framework for scaling AI and Python applications, providing distributed compute, Ray Train, Ray Tune, and Ray Serve for end-to-end ML workloads.
 
-- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Event-driven, declarative YAML-based workflow orchestrator supporting scheduled, real-time, and microservice-based data and ML pipelines.
 
-- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Foundational open-source MLOps platform providing experiment tracking, reproducible ML project packaging, a centralized Model Registry, and GenAI evaluation/tracing.
 
-- **[Prefect](https://github.com/PrefectHQ/prefect)** [![GitHub Stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+- **[Prefect](https://github.com/PrefectHQ/prefect)** [![GitHub_Stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
   Pythonic workflow orchestration engine turning standard Python functions into observable, fault-tolerant data and ML pipelines with dynamic task mapping and event triggers.
 
-- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** [![GitHub Stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
+- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** [![GitHub_Stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
   Container-native workflow engine for orchestrating parallel jobs and ML pipelines on Kubernetes.
 
-- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub_Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
   Next-generation asset-oriented orchestrator built for data and ML engineering, treating tables, ML models, and datasets as first-class software-defined assets with built-in lineage.
 
-- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Git-like version control system for ML datasets, models, and reproducible pipeline DAGs.
 
-- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Modular SQL transformation and feature engineering framework commonly orchestrated inside Airflow or Dagster.
 
-- **[Dask](https://github.com/dask/dask)** [![GitHub Stars](https://img.shields.io/github/stars/dask/dask?style=social&color=white)](https://github.com/dask/dask/stargazers)  
+- **[Dask](https://github.com/dask/dask)** [![GitHub_Stars](https://img.shields.io/github/stars/dask/dask?style=social&color=white)](https://github.com/dask/dask/stargazers)  
   Flexible parallel Python analytics library for distributed NumPy, pandas, and scikit-learn/XGBoost pipelines on laptops or Kubernetes.
 
-- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub Stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
+- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub_Stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
   Open-source Python framework for creating reproducible, maintainable, and modular data science and ML pipelines.
 
-- **[Metaflow (Netflix)](https://github.com/Netflix/metaflow)** [![GitHub Stars](https://img.shields.io/github/stars/Netflix/metaflow?style=social&color=white)](https://github.com/Netflix/metaflow/stargazers)  
+- **[Metaflow (Netflix)](https://github.com/Netflix/metaflow)** [![GitHub_Stars](https://img.shields.io/github/stars/Netflix/metaflow?style=social&color=white)](https://github.com/Netflix/metaflow/stargazers)  
   Human-centric data science and ML orchestration framework simplifying local-to-cloud execution, versioning, and elastic GPU scaling for Python and R workflows.
 
-- **[Mage (`mage-ai`)](https://github.com/mage-ai/mage-ai)** [![GitHub Stars](https://img.shields.io/github/stars/mage-ai/mage-ai?style=social&color=white)](https://github.com/mage-ai/mage-ai/stargazers)  
+- **[Mage (`mage-ai`)](https://github.com/mage-ai/mage-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/mage-ai/mage-ai?style=social&color=white)](https://github.com/mage-ai/mage-ai/stargazers)  
   Modern hybrid notebook-and-pipeline open-source data orchestration tool combining interactive Python/SQL blocks with scheduled DAG runs and streaming pipelines.
 
-- **[Flyte](https://github.com/flyteorg/flyte)** [![GitHub Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
+- **[Flyte](https://github.com/flyteorg/flyte)** [![GitHub_Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
   Scalable, Kubernetes-native workflow and ML orchestration platform featuring strongly typed Python tasks, isolated container execution, caching, and full data lineage.
 
-- **[Feast](https://github.com/feast-dev/feast)** [![GitHub Stars](https://img.shields.io/github/stars/feast-dev/feast?style=social&color=white)](https://github.com/feast-dev/feast/stargazers)  
+- **[Feast](https://github.com/feast-dev/feast)** [![GitHub_Stars](https://img.shields.io/github/stars/feast-dev/feast?style=social&color=white)](https://github.com/feast-dev/feast/stargazers)  
   Leading open-source Feature Store bridging offline data warehouses and online low-latency key-value stores to prevent training-serving skew in ML pipelines.
 
-- **[ClearML](https://github.com/clearml/clearml)** [![GitHub Stars](https://img.shields.io/github/stars/clearml/clearml?style=social&color=white)](https://github.com/clearml/clearml/stargazers)  
+- **[ClearML](https://github.com/clearml/clearml)** [![GitHub_Stars](https://img.shields.io/github/stars/clearml/clearml?style=social&color=white)](https://github.com/clearml/clearml/stargazers)  
   End-to-end open-source MLOps suite covering experiment management, data versioning, pipeline orchestration, and remote GPU agent scheduling.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Visual, scalable dataflow orchestration system for automating real-time data ingestion and routing into ML pipelines.
 
-- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
+- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub_Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
   Extensible, stack-agnostic open-source MLOps framework unifying pipeline orchestration, artifact stores, feature stores, and model deployers across local and cloud setups.
 
-- **[Kubeflow & Kubeflow Pipelines](https://github.com/kubeflow/pipelines)** [![GitHub Stars](https://img.shields.io/github/stars/kubeflow/pipelines?style=social&color=white)](https://github.com/kubeflow/pipelines/stargazers)  
+- **[Kubeflow & Kubeflow Pipelines](https://github.com/kubeflow/pipelines)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/pipelines?style=social&color=white)](https://github.com/kubeflow/pipelines/stargazers)  
   Cloud-native, Kubernetes-based MLOps platform for building, deploying, and managing portable, scalable end-to-end machine learning workflows and experiment runs.
 
-- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub Stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
+- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub_Stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
   Next-generation data transformation and SQL orchestration framework with virtual data environments and column-level lineage.
 
-- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
   Open standard for capturing end-to-end dataset and feature lineage across Airflow, Dagster, Spark, and dbt runs.
 
-- **[Apache Hop](https://github.com/apache/hop)** [![GitHub Stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
+- **[Apache Hop](https://github.com/apache/hop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
   Visual data orchestration and metadata-driven pipeline platform for enterprise data engineering and ML preparation.
 
 > 💡 **Building a Custom Sovereign Stack?** Combine **Dagster / Apache Airflow / Flyte** (workflow & asset orchestration), **Ray / Apache Spark** (distributed feature engineering & ML training), **Feast** (online/offline feature store), **MLflow / ClearML** (experiment tracking & model registry), and **OpenLineage** (end-to-end lineage).
